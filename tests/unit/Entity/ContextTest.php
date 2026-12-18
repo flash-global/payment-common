@@ -7,6 +7,8 @@ use Fei\Service\Payment\Entity\Payment;
 
 class ContextTest extends Unit
 {
+    use \LegacyAttributeAssertions;
+
     public function testIdAccessors()
     {
         $context = new Context();

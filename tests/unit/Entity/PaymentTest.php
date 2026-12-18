@@ -9,6 +9,8 @@ use Ramsey\Uuid\Uuid;
 
 class PaymentTest extends Unit
 {
+    use \LegacyAttributeAssertions;
+
     public function testIdAccessors()
     {
         $payment = new Payment();
@@ -320,7 +322,7 @@ class PaymentTest extends Unit
         $this->assertAttributeEquals($payment->getVat(), 'vat', $payment);
     }
 
-    public function getDataForVatFunction()
+    public static function getDataForVatFunction()
     {
         return [
             [0], [1], [0.5], [-1], [-2.01]
