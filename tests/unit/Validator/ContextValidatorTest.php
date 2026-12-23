@@ -2,7 +2,7 @@
 namespace Tests\Fei\Service\Payment\Entity;
 
 use Codeception\Test\Unit;
-use Codeception\Util\Stub;
+use Codeception\Stub;
 use Doctrine\Common\Collections\ArrayCollection;
 use Fei\Service\Payment\Entity\Context;
 use Fei\Service\Payment\Entity\Payment;

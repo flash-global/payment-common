@@ -409,7 +409,7 @@ class PaymentValidator extends AbstractValidator
             return false;
         } else {
             $savedCallback = $callbackUrl[Payment::CALLBACK_URL_SAVED];
-            if (filter_var($savedCallback, FILTER_VALIDATE_URL, FILTER_FLAG_SCHEME_REQUIRED) === false) {
+            if (filter_var($savedCallback, FILTER_VALIDATE_URL) === false) {
                 $this->addError(
                     'callbackUrl',
                     'The callback URL for the event saved has to be a valid URL'
